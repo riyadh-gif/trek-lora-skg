@@ -1,0 +1,16 @@
+self-check: sintetis N=1000 r=0.8 f=1.152
+0/200 10s {'urutan': 0, 'E_uji10': 13, 'E_ideal': 15, 'E_nyata': None, 'f': 1.1206074275655036, 'menit': nan, 'paket': nan}
+20/200 38s {'urutan': 20, 'E_uji10': 17, 'E_ideal': 18, 'E_nyata': None, 'f': 1.122237283020857, 'menit': nan, 'paket': nan}
+40/200 71s {'urutan': 40, 'E_uji10': 16, 'E_ideal': 18, 'E_nyata': None, 'f': 1.1318287342513278, 'menit': nan, 'paket': nan}
+60/200 106s {'urutan': 60, 'E_uji10': 14, 'E_ideal': 16, 'E_nyata': None, 'f': 1.123544561800128, 'menit': nan, 'paket': nan}
+80/200 259s {'urutan': 80, 'E_uji10': 13, 'E_ideal': 14, 'E_nyata': None, 'f': 1.1262320238087502, 'menit': nan, 'paket': nan}
+100/200 593s {'urutan': 100, 'E_uji10': 17, 'E_ideal': 18, 'E_nyata': None, 'f': 1.1212064056505455, 'menit': nan, 'paket': nan}
+120/200 842s {'urutan': 120, 'E_uji10': 14, 'E_ideal': 14, 'E_nyata': None, 'f': 1.1339822059628066, 'menit': nan, 'paket': nan}
+140/200 1062s {'urutan': 140, 'E_uji10': 14, 'E_ideal': 15, 'E_nyata': None, 'f': 1.1263007866359285, 'menit': nan, 'paket': nan}
+160/200 1141s {'urutan': 160, 'E_uji10': 16, 'E_ideal': 16, 'E_nyata': None, 'f': 1.1177751059622092, 'menit': nan, 'paket': nan}
+180/200 1323s {'urutan': 180, 'E_uji10': 17, 'E_ideal': 17, 'E_nyata': None, 'f': 1.1278043873674006, 'menit': nan, 'paket': nan}
+self-check: sintetis N=1000 r=0.8 f=1.152
+self-check: sintetis N=1000 r=0.8 f=1.152
+self-check: sintetis N=1000 r=0.8 f=1.152
+self-check: sintetis N=1000 r=0.8 f=1.152
+HQ kode nyata: TIDAK LAYAK P=0.000 medE=inf f=1.124 (dekat ideal) dE=inf

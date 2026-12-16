@@ -1,0 +1,5 @@
+{'K': 20, 'median_n': 894.5, 'menit_kontak': 29.8, 'waktu_udara_s': 50.6, 'jam_anggaran': 1.41}
+{'K': 40, 'median_n': 1778.0, 'menit_kontak': 59.3, 'waktu_udara_s': 100.6, 'jam_anggaran': 2.8}
+{'K': 80, 'median_n': 3568.0, 'menit_kontak': 118.9, 'waktu_udara_s': 201.9, 'jam_anggaran': 5.61}
+{'K': 160, 'median_n': 7156.5, 'menit_kontak': 238.6, 'waktu_udara_s': 405.1, 'jam_anggaran': 11.25}
+{'K': 'uji19 n=400', 'median_n': 400, 'menit_kontak': 13.3, 'waktu_udara_s': 22.6, 'jam_anggaran': 0.63}

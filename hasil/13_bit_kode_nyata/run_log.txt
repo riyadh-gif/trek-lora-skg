@@ -1,0 +1,35 @@
+self-check: m=1 f=1.189; m=2 f=1.189; m=3 f=1.152 ; reproduksi uji 12 OK
+0/1620 52s {'pool': 'HQ', 'm': 1, 'urutan': 0, 'E_ideal': 24, 'E_nyata': None, 'f': 1.1615037554736942, 'menit': nan, 'paket': nan}
+50/1620 108s {'pool': 'HQ', 'm': 1, 'urutan': 50, 'E_ideal': 26, 'E_nyata': None, 'f': 1.1839470808673307, 'menit': nan, 'paket': nan}
+100/1620 126s {'pool': 'HQ', 'm': 1, 'urutan': 100, 'E_ideal': 23, 'E_nyata': None, 'f': 1.163402193623708, 'menit': nan, 'paket': nan}
+150/1620 224s {'pool': 'HQ', 'm': 1, 'urutan': 150, 'E_ideal': 25, 'E_nyata': None, 'f': 1.1654327791331431, 'menit': nan, 'paket': nan}
+200/1620 326s {'pool': 'HQ', 'm': 2, 'urutan': 0, 'E_ideal': 15, 'E_nyata': None, 'f': 1.1600172311798265, 'menit': nan, 'paket': nan}
+250/1620 562s {'pool': 'HQ', 'm': 2, 'urutan': 50, 'E_ideal': 17, 'E_nyata': None, 'f': 1.1703467443986808, 'menit': nan, 'paket': nan}
+300/1620 627s {'pool': 'HQ', 'm': 2, 'urutan': 100, 'E_ideal': 18, 'E_nyata': None, 'f': 1.1605377783100084, 'menit': nan, 'paket': nan}
+350/1620 681s {'pool': 'HQ', 'm': 2, 'urutan': 150, 'E_ideal': 18, 'E_nyata': None, 'f': 1.1610932362271444, 'menit': nan, 'paket': nan}
+400/1620 744s {'pool': 'HQ', 'm': 3, 'urutan': 0, 'E_ideal': 15, 'E_nyata': None, 'f': 1.1206074275655036, 'menit': nan, 'paket': nan}
+450/1620 771s {'pool': 'CP', 'm': 1, 'urutan': 30, 'E_ideal': 27, 'E_nyata': None, 'f': 1.1437586079039643, 'menit': nan, 'paket': nan}
+500/1620 783s {'pool': 'CP', 'm': 1, 'urutan': 80, 'E_ideal': 28, 'E_nyata': None, 'f': 1.1713856274185528, 'menit': nan, 'paket': nan}
+550/1620 796s {'pool': 'CP', 'm': 1, 'urutan': 130, 'E_ideal': 27, 'E_nyata': None, 'f': 1.1597364149851732, 'menit': nan, 'paket': nan}
+600/1620 809s {'pool': 'CP', 'm': 1, 'urutan': 180, 'E_ideal': 28, 'E_nyata': None, 'f': 1.1713856274185528, 'menit': nan, 'paket': nan}
+650/1620 840s {'pool': 'CP', 'm': 2, 'urutan': 30, 'E_ideal': 18, 'E_nyata': None, 'f': 1.1721833823401417, 'menit': nan, 'paket': nan}
+700/1620 891s {'pool': 'CP', 'm': 2, 'urutan': 80, 'E_ideal': 20, 'E_nyata': None, 'f': 1.185109974558273, 'menit': nan, 'paket': nan}
+750/1620 931s {'pool': 'CP', 'm': 2, 'urutan': 130, 'E_ideal': 18, 'E_nyata': None, 'f': 1.1800786632526756, 'menit': nan, 'paket': nan}
+800/1620 971s {'pool': 'CP', 'm': 2, 'urutan': 180, 'E_ideal': 18, 'E_nyata': None, 'f': 1.185109974558273, 'menit': nan, 'paket': nan}
+850/1620 1021s {'pool': 'CP', 'm': 3, 'urutan': 30, 'E_ideal': 18, 'E_nyata': None, 'f': 1.1247104896425066, 'menit': nan, 'paket': nan}
+900/1620 1087s {'pool': 'CP', 'm': 3, 'urutan': 80, 'E_ideal': 18, 'E_nyata': None, 'f': 1.1327464319806213, 'menit': nan, 'paket': nan}
+950/1620 1148s {'pool': 'CP', 'm': 3, 'urutan': 130, 'E_ideal': 18, 'E_nyata': None, 'f': 1.1242786531839724, 'menit': nan, 'paket': nan}
+1000/1620 1214s {'pool': 'CP', 'm': 3, 'urutan': 180, 'E_ideal': 18, 'E_nyata': None, 'f': 1.1327464319806213, 'menit': nan, 'paket': nan}
+1050/1620 1234s {'pool': 'TANPA_GEOM', 'm': 1, 'urutan': 30, 'E_ideal': None, 'E_nyata': None, 'f': nan, 'menit': nan, 'paket': nan}
+1100/1620 1234s {'pool': 'TANPA_GEOM', 'm': 1, 'urutan': 80, 'E_ideal': None, 'E_nyata': None, 'f': nan, 'menit': nan, 'paket': nan}
+1150/1620 1234s {'pool': 'TANPA_GEOM', 'm': 1, 'urutan': 130, 'E_ideal': None, 'E_nyata': None, 'f': nan, 'menit': nan, 'paket': nan}
+1200/1620 1234s {'pool': 'TANPA_GEOM', 'm': 1, 'urutan': 180, 'E_ideal': None, 'E_nyata': None, 'f': nan, 'menit': nan, 'paket': nan}
+1250/1620 1234s {'pool': 'TANPA_GEOM', 'm': 2, 'urutan': 30, 'E_ideal': None, 'E_nyata': None, 'f': nan, 'menit': nan, 'paket': nan}
+1300/1620 1234s {'pool': 'TANPA_GEOM', 'm': 2, 'urutan': 80, 'E_ideal': None, 'E_nyata': None, 'f': nan, 'menit': nan, 'paket': nan}
+1350/1620 1234s {'pool': 'TANPA_GEOM', 'm': 2, 'urutan': 130, 'E_ideal': None, 'E_nyata': None, 'f': nan, 'menit': nan, 'paket': nan}
+1400/1620 1234s {'pool': 'TANPA_GEOM', 'm': 2, 'urutan': 180, 'E_ideal': None, 'E_nyata': None, 'f': nan, 'menit': nan, 'paket': nan}
+1450/1620 1234s {'pool': 'TANPA_GEOM', 'm': 3, 'urutan': 30, 'E_ideal': None, 'E_nyata': None, 'f': nan, 'menit': nan, 'paket': nan}
+1500/1620 1234s {'pool': 'TANPA_GEOM', 'm': 3, 'urutan': 80, 'E_ideal': None, 'E_nyata': None, 'f': nan, 'menit': nan, 'paket': nan}
+1550/1620 1234s {'pool': 'TANPA_GEOM', 'm': 3, 'urutan': 130, 'E_ideal': None, 'E_nyata': None, 'f': nan, 'menit': nan, 'paket': nan}
+1600/1620 1234s {'pool': 'TANPA_GEOM', 'm': 3, 'urutan': 180, 'E_ideal': None, 'E_nyata': None, 'f': nan, 'menit': nan, 'paket': nan}
+selesai 1235s; HQ layak: []; terbaik nyata None, ideal None

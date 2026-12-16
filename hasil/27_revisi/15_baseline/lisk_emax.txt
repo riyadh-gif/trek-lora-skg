@@ -1,0 +1,6 @@
+ALL22 0.0 H_E1/pair 0.0099  H_Emax/pair 0.0090  H_E1 8.0372  H_Emax 7.3274  selisih 0.7098
+ALL22 0.25 H_E1/pair 0.0060  H_Emax/pair 0.0055  H_E1 4.8708  H_Emax 4.4408  selisih 0.4300
+TANPA_GEOM 0.0 H_E1/pair 0.0113  H_Emax/pair 0.0103  H_E1 8.0152  H_Emax 7.3055  selisih 0.7098
+TANPA_GEOM 0.25 H_E1/pair 0.0069  H_Emax/pair 0.0063  H_E1 4.8587  H_Emax 4.4287  selisih 0.4300
+HQ 0.0 H_E1/pair 0.0002  H_Emax/pair 0.0002  H_E1 0.0284  H_Emax 0.0284  selisih 0.0000
+HQ 0.25 H_E1/pair 0.0001  H_Emax/pair 0.0001  H_E1 0.0172  H_Emax 0.0172  selisih 0.0000

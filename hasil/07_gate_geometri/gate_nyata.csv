@@ -1,0 +1,23 @@
+scenario,link,mobility,n,r_tunggal,p_tunggal,r_ganda,p_ganda,r_gabungan,p_gabungan,p_alice,p_bob,abort_gabungan,abort_alice,abort_bob
+A,V2I,Straight road,42,0.0464,0.855,0.0265,0.96,0.0464,0.98,0.99,0.99,False,False,False
+B,V2I,Straight road,39,0.1637,0.565,0.1743,0.545,0.1743,0.765,0.955,0.635,False,False,False
+C,V2I,Turn,35,0.5343,0.035,0.4161,0.185,0.5343,0.08,0.075,0.075,False,False,False
+D,V2I,Turn,50,0.2551,0.21,0.0825,0.77,0.2551,0.365,0.34,0.795,False,False,False
+E,V2I,Straight road,32,0.1863,0.66,0.1212,0.76,0.1863,0.83,0.595,0.38,False,False,False
+F,V2I,Straight road,36,0.0518,0.9,0.0499,0.945,0.0518,0.99,0.99,0.715,False,False,False
+G,V2I,Turn,31,0.2102,0.6,0.203,0.615,0.2102,0.79,0.61,0.685,False,False,False
+H,V2I,Turn,30,0.6077,0.025,0.7153,0.005,0.7153,0.005,0.005,0.005,True,True,True
+I,V2I,Straight road,37,0.1749,0.535,0.0307,0.985,0.1749,0.815,0.935,0.875,False,False,False
+J,V2I,Straight road,31,0.5154,0.05,0.2004,0.57,0.5154,0.08,0.085,0.595,False,False,False
+K,V2V,Same direction,41,0.2408,0.165,0.4269,0.02,0.4269,0.02,0.16,0.01,True,False,True
+L,V2V,Same direction,41,0.034,0.85,0.1191,0.585,0.1191,0.755,0.105,0.815,False,False,False
+M,V2V,Opposite directions,26,0.5018,0.105,0.5441,0.08,0.5441,0.13,0.87,0.11,False,False,False
+N,V2V,Opposite directions,19,0.7948,0.005,0.7344,0.025,0.7948,0.01,0.005,0.02,True,True,True
+O,V2V,Opposite directions,26,0.4994,0.335,0.3029,0.595,0.4994,0.43,0.33,0.68,False,False,False
+P,V2V,Opposite directions,28,0.7364,0.065,0.8377,0.005,0.8377,0.005,0.01,0.005,True,True,True
+Q,V2V,Same direction,15,0.2296,0.495,0.6375,0.025,0.6375,0.025,0.885,0.04,True,False,True
+R,V2V,Same direction,84,0.0428,0.765,0.1163,0.43,0.1163,0.65,0.61,0.885,False,False,False
+S,V2V,Same direction,78,0.2415,0.035,0.2992,0.075,0.2992,0.085,0.495,0.125,False,False,False
+T,V2V,Same direction,57,0.1492,0.315,0.1742,0.455,0.1742,0.57,0.855,0.495,False,False,False
+U,V2V,Opposite directions,20,0.7898,0.005,0.4372,0.4,0.7898,0.02,0.535,0.02,True,False,True
+V,V2V,Opposite directions,16,0.6841,0.055,0.6402,0.155,0.6841,0.09,0.07,0.09,False,False,False

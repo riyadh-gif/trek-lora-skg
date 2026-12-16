@@ -1,0 +1,23 @@
+scenario,site,link,mobility,speed_kmh,rounds,rows,valid_pairs,ab_csv,eve_csv,source_ab,source_ab_md5,source_eve,source_eve_md5
+A,Pakuwon,V2I,Straight road,20,1-42,42,42,ab/A.csv,,data_mentah_mashabib/Pakuwon/combined_v2i lurus 20.csv,c6d4647943a70f70246efc67fb059062,,
+B,Pakuwon,V2I,Straight road,30,1-39,39,39,ab/B.csv,eve/B.csv,data_mentah_mashabib/Pakuwon/combined_v2i lurus 30.csv,278ed4015cc359cd462938ad3b0b3f6e,data_mentah_mashabib/Pakuwon/filtered_eve_combined_v2i lurus 30.csv,cc5a03156e2138d6b02c2b6a1473c784
+C,Pakuwon,V2I,Turn,20,all,35,35,ab/C.csv,eve/C.csv,data_mentah_mashabib/Pakuwon/combined_v2i belok 20.csv,f324b5e695df40a4aad56a79853c3958,data_mentah_mashabib/Pakuwon/filtered_eve_combined_v2i belok 20.csv,e11eaf7f7c3e2c43b049820381253040
+D,Pakuwon,V2I,Turn,30,all,50,50,ab/D.csv,eve/D.csv,data_mentah_mashabib/Pakuwon/combined_v2i belok 30.csv,eca3b9cd91951045bc74286e303a0e60,data_mentah_mashabib/Pakuwon/filtered_eve_combined_v2i belok 30.csv,589aa6e7f84043fd544e19a6ba80a91e
+E,Pondok Candra,V2I,Straight road,20,all,34,32,ab/E.csv,,data_mentah_mashabib/PondokCandra/combined_v2ilurus20km.csv,b8804399bdf410a97d588366956205aa,,
+F,Pondok Candra,V2I,Straight road,30,all,37,36,ab/F.csv,,data_mentah_mashabib/PondokCandra/combined_v2ilurus30km.csv,c0cb7d9e7d01cd2be0136d66d03dd8dc,,
+G,Dharmahusada,V2I,Turn,20,all,31,31,ab/G.csv,,darmahusada/combined_V2Ibelok20.csv,1bc6f1f5bc4cfc03b1f02e86b1d078c7,,
+H,Dharmahusada,V2I,Turn,30,all,30,30,ab/H.csv,,darmahusada/combined_V2Ibelok30.csv,a1bad3ba3b0be07081391f2a5e578cea,,
+I,Dharmahusada,V2I,Straight road,20,all,38,37,ab/I.csv,,darmahusada/combined_V2Ilurus20.csv,a581a9378d9ea814945c81210e4fd380,,
+J,Dharmahusada,V2I,Straight road,30,all,31,31,ab/J.csv,,darmahusada/combined_V2Ilurus30.csv,91ea56d1edc3ad1a8c5f15547f3ac913,,
+K,Pakuwon,V2V,Same direction,20,1-41,41,41,ab/K.csv,,data_mentah_mashabib/Pakuwon/combined_V2V_searah20.csv,acecdbec33a867675a045ee430238b04,,
+L,Pakuwon,V2V,Same direction,30,1-41,41,41,ab/L.csv,eve/L.csv,data_mentah_mashabib/Pakuwon/combined_V2V_searah30.csv,b4776a6df651ce0856269d845abdf858,data_mentah_mashabib/Pakuwon/filtered_eve_combined_V2V_searah30.csv,50058cba65d1619eacace99d78b30fcf
+M,Pakuwon,V2V,Opposite directions,20,all,26,26,ab/M.csv,eve/M.csv,data_mentah_mashabib/Pakuwon/combined_V2V_berlawanan20.csv,69929bbaa5a45bd0aaffe47ece14ec9f,data_mentah_mashabib/Pakuwon/filtered_eve_combined_V2V_berlawanan20.csv,991a340f42e06d04a509e077a17082ff
+N,Pakuwon,V2V,Opposite directions,30,all,19,19,ab/N.csv,eve/N.csv,data_mentah_mashabib/Pakuwon/combined_V2V_berlawanan30.csv,e31b41cf6afeda613fdf6fdb04ba77c1,data_mentah_mashabib/Pakuwon/filtered_eve_combined_V2V_berlawanan30.csv,b72ef8ef6bdf5c303e0d931cea860961
+O,Pondok Candra,V2V,Opposite directions,20,all,26,26,ab/O.csv,,data_mentah_mashabib/PondokCandra/combined_v2vlawan20.csv,c8c53b756fa7873bb6162236a7266656,,
+P,Pondok Candra,V2V,Opposite directions,30,all,28,28,ab/P.csv,,data_mentah_mashabib/PondokCandra/combined_v2vlawan30.csv,f2ac4f9da6371e5ca77bebe8088ae272,,
+Q,Pondok Candra,V2V,Same direction,20,all,15,15,ab/Q.csv,,data_mentah_mashabib/PondokCandra/combined_v2vsearah20.csv,8878ff07b68c6d69bed1011bd664f766,,
+R,Pondok Candra,V2V,Same direction,30,all,84,84,ab/R.csv,,data_mentah_mashabib/PondokCandra/combined_v2vsearah30.csv,761057d8f4be5c47bddc33fb32151564,,
+S,Dharmahusada,V2V,Same direction,20,all,78,78,ab/S.csv,,data_mentah_mashabib/Dharmahusada/combined_V2Vsearah20.csv,cd1c68cc629d547ff742d56d37edd11b,,
+T,Dharmahusada,V2V,Same direction,30,all,57,57,ab/T.csv,,data_mentah_mashabib/Dharmahusada/combined_V2Vsearah30.csv,5eff197376ede494f92cb3df08bf5a16,,
+U,Dharmahusada,V2V,Opposite directions,20,all,20,20,ab/U.csv,,data_mentah_mashabib/Dharmahusada/combined_V2Vberlawanan20.csv,774cba1ddcf0a8558d3dc0b9bd94fe28,,
+V,Dharmahusada,V2V,Opposite directions,30,all,16,16,ab/V.csv,,data_mentah_mashabib/Dharmahusada/combined_V2Vberlawanan30.csv,9594431d7caae643f2053e32a4c5b260,,

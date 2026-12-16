@@ -1,0 +1,2 @@
+kalibrasi: var(tren)/var(residu) = 6.92, rho residu = -0.18
+selesai 31s | R1 False | R2 False | R3 0/22

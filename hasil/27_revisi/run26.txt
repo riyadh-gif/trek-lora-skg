@@ -1,0 +1,2 @@
+rhat: {'V0': 0.9816, 'RLO': 0.9616, 'RHI': 0.99, 'T4': 0.9817, 'Q1': 0.9782, 'W': 0.9579} | SDF 4.425
+selesai 8s | beda25 0 | R1 True | R2 {'V0': False, 'T4': False, 'RLO': False, 'RHI': False, 'Q1': False, 'W': False} | R3 True []

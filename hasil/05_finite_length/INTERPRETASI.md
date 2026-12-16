@@ -1,0 +1,9 @@
+# Interpretasi panjang blok hingga dan sweet spot (ditulis SETELAH melihat hasil; bukan bagian keputusan yang dikunci)
+
+1. **Keunggulan soft bertahan dan malah sedikit membesar.** Rasio median n*_hard / n*_soft3 naik dari 2,01 (asimtotik, uji 04) ke 2,23 (panjang hingga). Hard 1 bit punya varentropi per bit informasi lebih besar, jadi penalti panjang hingga lebih berat baginya.
+2. **Penalti panjang hingga besar.** Median n* soft 3 bit naik dari 378 (asimtotik) ke 958; hard 1 bit dari 761 ke 2140. Pada n puluhan, penalti orde kedua mendominasi.
+3. **Tidak ada sesi yang cukup dengan panjangnya sendiri.** Semua titik sesi berada sekitar 5-30 kali di bawah kurva n* (lihat `sweet_spot.png`). Kelas "sweet spot" memakai ambang 10 x n, jadi artinya "cukup jika sesi 10 kali lebih panjang".
+4. **Sweet spot (Eve kuat): r residu >= 0,7.** C, N, O, P masuk sweet spot; R cukup untuk keduanya karena n = 84. Pada r 0,7-0,9, soft 3 bit butuh 115-341 sampel (3,8-11,4 menit pada 2 s), hard 1 bit 318-809 (10,6-27 menit).
+5. **Faktor lokasi lebih kuat dari tipe link atau kecepatan [post hoc, n kecil].** Median r residu: Pondok Candra 0,72 (6 sesi), Dharmahusada 0,46, Pakuwon 0,32. V2V vs V2I (0,46 vs 0,52) dan 20 vs 30 km/h (0,52 vs 0,54) hampir sama. Berlawanan arah punya r tertinggi (P, N, O) tetapi juga rendah (U, M).
+6. **Kecurigaan yang harus diuji: r tinggi pada sesi berlawanan arah bisa sisa tren jarak.** Saat berpapasan, jarak berubah cepat (kecepatan relatif 40-60 km/h), sehingga variasi berskala di bawah 22 s bisa jadi masih path loss yang bisa diprediksi Eve dengan geometri. N dan C punya rekaman Eve; ini uji paling murah untuk kecurigaan itu.
+7. **Ironi skenario.** Sesi dengan r tertinggi (berlawanan arah) secara fisik paling singkat kontaknya (19-28 sampel). Sweet spot dalam praktik butuh kontak beberapa menit: kendaraan searah (konvoi), probing lebih cepat jika duty cycle mengizinkan, atau akumulasi kunci dari beberapa pertemuan.

@@ -1,0 +1,1 @@
+selesai 5s | K1 True | K1b 0 | K2 True | K3 False | {'monobit': nan, 'blockfreq_M128': nan, 'runs': nan, 'apen_m2': nan}

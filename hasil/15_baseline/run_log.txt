@@ -1,0 +1,3 @@
+self-check uji 13: m=1 f=1.189; m=2 f=1.189; m=3 f=1.152 | HQ: ['C', 'E', 'P', 'R']
+PROP-hilir selesai 2s
+selesai 3s | T1 TIDAK BOLEH | T2 BOLEH | T3 HANYA 'anggaran berhingga dengan dekoder ideal' | T4 BOLEH

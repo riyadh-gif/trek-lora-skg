@@ -1,0 +1,7 @@
+varian,rhat,r_res_median,kunci,sesi,KA_sama_KB,tag_lolos_tapi_beda,median_panjang,total_bit,eve_min_def,eve_maks_def,pita_atas,eve_plane_persis_maks
+V0,0.9816,0.9821,2,20,2,0,212.5,425,0.4729,0.5129,0.5728,0
+T4,0.9817,0.9825,2,20,2,0,217.0,434,0.4885,0.5092,0.572,0
+RLO,0.9616,0.9821,0,20,0,0,0.0,0,nan,nan,nan,0
+RHI,0.99,0.9821,0,20,0,0,0.0,0,nan,nan,nan,0
+Q1,0.9782,0.9789,2,20,2,0,176.0,352,0.4375,0.5312,0.58,0
+W,0.9579,0.9797,0,20,0,0,0.0,0,nan,nan,nan,0
