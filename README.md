@@ -51,9 +51,13 @@ TREK_REV=1 python wilayah_operasi.py ../dataset ../../hasil/27_revisi/19_wilayah
 
 The first lines of each script give its usage and the rule file it follows.
 
+### Note on hash seeds
+
+In `kunci_e2e.py` the seeds of the verification tag and of the privacy-amplification hash come from a constant (`PUB = 20261225`) combined with the purpose, session index and bit-plane, so that every run reproduces the paper. The seeds never depend on the key bits, which come from a separate generator, so the 2^-t collision bound of the universal tag still holds in these experiments. A deployed system should not reuse a fixed constant: Alice should draw a fresh random seed for every session and announce it over the public channel, as Section 2 of the paper describes.
+
 ## Data provenance
 
-The field sessions were recorded at three sites in East Java, Indonesia (Pakuwon, Dharmahusada and Pondok Candra), with vehicles at 20 and 30 km/h, and were first published with M. Yuliana et al., "Adaptive secret key generation from sparse RSSI observations for LoRa-based vehicular communications," Int. J. Intell. Eng. Syst., vol. 19, no. 12, 2026, doi: 10.22266/ijies2026.1231.72 (raw files: https://github.com/mahyaSjaaa/paper_skg, tag v1.0). `manifest.csv` lists the MD5 of every source file.
+The field sessions were recorded at three sites in East Java, Indonesia (Pakuwon, Dharmahusada and Pondok Candra), with vehicles at 20 and 30 km/h, and were first published with M. Yuliana et al., "Adaptive secret key generation from sparse RSSI observations for LoRa-based vehicular communications," Int. J. Intell. Eng. Syst., vol. 19, no. 12, pp. 1553–1579, 2026, doi: 10.22266/ijies2026.1231.72 (raw files: https://github.com/mahyaSjaaa/paper_skg, tag v1.0). `manifest.csv` lists the MD5 of every source file.
 
 The external sessions come from https://github.com/oliveiraleo/RSSignal-LoRa (MIT licence, `algoritmabaru/dataset_eksternal/LICENSE-RSSignal-LoRa`).
 
