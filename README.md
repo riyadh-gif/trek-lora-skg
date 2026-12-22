@@ -12,7 +12,7 @@ TREK (Trend-Removed, Entropy-certified Key generation) takes the Savitzky-Golay 
 | `algoritmabaru/prepare_dataset.py` | Rebuilds `dataset/` from the public repository of the original measurement campaign |
 | `algoritmabaru/dataset_eksternal/` | Five sessions of the RSSignal-LoRa dataset by de Oliveira et al., redistributed under its MIT licence |
 | `algoritmabaru/eksperimen/` | Evaluation scripts, one per test, plus shared code in `common.py` |
-| `hasil/` | Outputs of every test; each folder has the rules (`PRAREG.md`) fixed before the test was run |
+| `hasil/` | Outputs of every test; folders 02 to 26 (except 20) also hold the rules (`PRAREG.md`) fixed before the test was run |
 
 Comments and internal notes are in Indonesian; file and folder names follow the test numbers below.
 
